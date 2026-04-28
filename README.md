@@ -5,9 +5,8 @@ This project trains a bagging ensemble of decision trees to predict customer chu
 ## Setup
 
 ```bash
-python -m venv salesenv
-./salesenv/Scripts/Activate.ps1
-python -m pip install --upgrade pip
+python -m venv churnenv
+./churnenv/Scripts/activate
 pip install -r requirements.txt
 ```
 
